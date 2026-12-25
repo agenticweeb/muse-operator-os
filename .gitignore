@@ -1,0 +1,5 @@
+.env
+offset.txt
+*.log
+*.png
+__pycache__/
