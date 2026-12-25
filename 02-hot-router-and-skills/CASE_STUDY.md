@@ -1,0 +1,2 @@
+# 81 idle to hot router
+81 skills sat idle because agent lacked forced routing. Fix: 31-line AGENTS.md, 9 hot tasks, 79 cold indexed, mandatory [SKILL CHECK] opening. Taste-skill blocks generic slate/indigo/purple UI; render and inspect screenshot. Lightpanda wrapper disables telemetry; cloud DNS answers 198.18.x.x fake-IP, so never pass --block-private-networks. yt-dlp plus ffmpeg cut clips with zero Docker; verify duration, dimensions, audio with ffprobe.
