@@ -1,0 +1,3 @@
+Muse Operator OS. Source-available MITNC-1.1, not OSI Open Source.
+Read AGENTS.md. Modules 01 charter/auditor, 02 hot router, 03 transparency/quota, 04 anti-slop research, 05 playbooks, 06 job radar, 07 QR.
+Sisters: muse-telegram-bridge-mitnc, global-freebie-radar. Secrets secure entry only. Prove HTTP/exit/screenshot.
