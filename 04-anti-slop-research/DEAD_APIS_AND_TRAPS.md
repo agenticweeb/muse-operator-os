@@ -1,0 +1,2 @@
+# Dead APIs and traps, verified Dec 2026
+Mistral free Experiment retired Nov 2026; browser tiers do not equal API credits. GitHub Models inference retired Jul 2026. Hugging Face Inference free monthly credits: none. Altare terms ban public proxies/VPN/ban evasion. AgentPhone outbound US SMS needs A2P 10DLC; OTP viewing can mask; budget registration. Pond5 rejects AI music; AudioJungle closed new audio authors. Draft2Digital charges setup; check current fee. TPT takes fees; verify. KDP royalty math needs print cost, trim, page count; avoid bot automation and account bans.
