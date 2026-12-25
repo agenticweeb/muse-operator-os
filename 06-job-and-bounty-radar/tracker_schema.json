@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "pay": {
+      "type": "string"
+    },
+    "deadline": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "fit": {
+      "type": "number"
+    }
+  }
+}
