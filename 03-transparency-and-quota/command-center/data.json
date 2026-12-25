@@ -1,0 +1,13 @@
+{
+  "lanes": [
+    {
+      "id": "example",
+      "lane": "Example Lane",
+      "platform": "Web",
+      "status": "building",
+      "cost_usd": 0,
+      "sales_usd": 0,
+      "verdict": "HOLD"
+    }
+  ]
+}
