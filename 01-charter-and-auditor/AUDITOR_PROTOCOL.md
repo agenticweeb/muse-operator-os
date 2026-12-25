@@ -1,0 +1,2 @@
+# Auditor Protocol
+Builder ships draft. Separate fresh auditor opens rendered files, checks every section/page type, rejects duplicate filler, clipped margins, overlap, stale numbers, dead URLs. Auditor marks REJECTED with exact page/line defects. Builder fixes internally. Nobody claims done without exit code, test output, diff, readback, screenshot, or live HTTP proof. Verify prices, dates, links against live sources. Inspect PDF/UI/cover visually. Keep secrets out of chat, hooks, repos.
